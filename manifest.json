@@ -1,0 +1,10 @@
+{
+  "version": "2026.12.14",
+  "channel": "stable",
+  "published": "2026-12-14",
+  "notes": "Scenic UI 3 — LAN playback, scheduled recordings, in-app updates.",
+  "ui": {
+    "version": "2026.12.14",
+    "url": "https://github.com/offairkoala/rewindDvrupdates/releases/latest/download/gui.html"
+  }
+}
